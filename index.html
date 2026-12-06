@@ -3,268 +3,233 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Prism AI | Virus Boss</title>
+  <meta name="description" content="Official Privacy Policy and Google Play Data Safety Disclosures for Solve Anything On Your Screen (Prism AI) — Screen OCR, AI Study & Quiz Assistant by Nomaan Khan (VirusBoss).">
+  <meta name="author" content="Nomaan Khan (VirusBoss)">
+  <title>Privacy Policy — Solve Anything On Your Screen (Prism AI) | VirusBoss</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --bg: #090d16;
-      --card-bg: #121826;
-      --text: #f1f5f9;
-      --text-muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-hover: #0ea5e9;
-      --border: #1e293b;
-      --tag-bg: rgba(56, 189, 248, 0.12);
-      --callout-bg: rgba(56, 189, 248, 0.08);
-      --code-bg: #1e293b;
-    }
-    @media (prefers-color-scheme: light) {
-      :root {
-        --bg: #f8fafc;
-        --card-bg: #ffffff;
-        --text: #0f172a;
-        --text-muted: #64748b;
-        --accent: #0284c7;
-        --accent-hover: #0369a1;
-        --border: #e2e8f0;
-        --tag-bg: rgba(2, 132, 199, 0.1);
-        --callout-bg: rgba(2, 132, 199, 0.06);
-        --code-bg: #f1f5f9;
-      }
-    }
+    :root { color-scheme: dark; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      padding: 40px 20px;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #161828, #050507 58%);
+      color: #f4f4f7;
+      line-height: 1.72;
+      min-height: 100vh;
+      padding: 36px 16px 56px;
     }
-    .container {
-      max-width: 860px;
-      margin: 0 auto;
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 44px;
-      box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+    .container { max-width: 920px; margin: 0 auto; }
+    .hero-card, .doc-card {
+      background: rgba(17, 18, 24, 0.78);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 30px;
+      backdrop-filter: blur(18px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      margin-bottom: 22px;
     }
-    header {
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 28px;
-      margin-bottom: 30px;
-    }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
     .badge {
       display: inline-block;
-      background: var(--tag-bg);
-      color: var(--accent);
-      font-size: 13px;
-      font-weight: 600;
-      padding: 5px 12px;
-      border-radius: 20px;
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      margin-bottom: 16px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: #42D99A;
+      background: rgba(66, 217, 154, 0.12);
+      border: 1px solid rgba(66, 217, 154, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .tag {
+      font-size: 12px;
+      color: #c7c9d9;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      padding: 4px 11px;
+      border-radius: 999px;
     }
     h1 {
-      font-size: 32px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(1.55rem, 3.6vw, 2.25rem);
       font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 8px;
-      color: var(--text);
+      margin: 10px 0 8px;
     }
-    .meta {
-      font-size: 14px;
-      color: var(--text-muted);
-    }
-    .meta code {
-      background: var(--code-bg);
-      padding: 2px 6px;
-      border-radius: 4px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 13px;
-    }
+    .meta { color: #a8abc0; font-size: 0.93rem; }
     .callout {
-      background: var(--callout-bg);
-      border-left: 4px solid var(--accent);
-      padding: 16px 20px;
-      border-radius: 8px;
-      margin: 24px 0 32px;
-    }
-    .callout p {
-      margin: 0;
-      color: var(--text);
-      font-size: 15px;
+      background: rgba(141, 121, 249, 0.1);
+      border: 1px solid rgba(185, 171, 255, 0.32);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      color: #e6e7f2;
+      font-size: 0.96rem;
     }
     h2 {
-      font-size: 21px;
-      font-weight: 700;
-      margin: 32px 0 14px;
-      color: var(--accent);
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.2rem;
+      color: #B9ABFF;
+      margin: 26px 0 10px;
     }
-    p, ul {
-      margin-bottom: 16px;
-      color: var(--text-muted);
-      font-size: 15px;
-    }
-    ul {
-      padding-left: 24px;
-    }
-    li {
-      margin-bottom: 10px;
-    }
-    strong {
-      color: var(--text);
-      font-weight: 600;
-    }
+    p, li { color: #d5d7e4; font-size: 0.97rem; }
+    p { margin-bottom: 10px; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 8px; }
+    ul ul { margin-top: 6px; }
+    a { color: #B9ABFF; text-decoration: none; }
+    a:hover { text-decoration: underline; }
     code {
-      background: var(--code-bg);
-      color: var(--accent);
+      font-family: 'JetBrains Mono', monospace;
+      background: rgba(255, 255, 255, 0.08);
       padding: 2px 6px;
-      border-radius: 4px;
-      font-size: 13px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      border-radius: 6px;
+      font-size: 0.88em;
     }
-    .grid-cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      margin: 20px 0;
-    }
-    .card {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
-    }
-    .card h3 {
-      font-size: 16px;
-      color: var(--text);
-      margin-bottom: 6px;
-    }
-    .card p {
-      font-size: 13px;
-      margin-bottom: 0;
-    }
-    .contact-box {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 20px;
-      margin: 20px 0;
-    }
-    .contact-box p {
-      margin-bottom: 8px;
-      color: var(--text);
-    }
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 500;
-    }
-    a:hover {
-      text-decoration: underline;
-      color: var(--accent-hover);
-    }
-    footer {
-      border-top: 1px solid var(--border);
-      margin-top: 40px;
-      padding-top: 24px;
-      font-size: 13px;
-      color: var(--text-muted);
-      text-align: center;
+    .footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 0.88rem;
+      color: #9699ad;
     }
   </style>
 </head>
 <body>
   <div class="container">
-    <header>
-      <div class="badge">Official Privacy Policy • Google Play Compliant</div>
-      <h1>Privacy Policy for Solve Anything On Your Screen (Prism AI)</h1>
+    <section class="hero-card">
+      <span class="badge">Google Play 2026 Compliant</span>
+      <h1>Privacy Policy — Solve Anything On Your Screen (Prism AI)</h1>
       <p class="meta">
-        <strong>App:</strong> Solve Anything On Your Screen / Prism AI &nbsp;|&nbsp;
-        <strong>Package ID:</strong> <code>com.aistudio.ocrmcqsolver.vrsbsx</code> &nbsp;|&nbsp;
-        <strong>Version:</strong> 3.8.5 (Build 11) &nbsp;|&nbsp;
-        <strong>Effective Date:</strong> November 27, 2026
+        <strong>Package ID:</strong> <code>com.aistudio.ocrmcqsolver.vrsbsx</code> &nbsp;•&nbsp;
+        <strong>Applies To:</strong> Version 3.8.x+ (Latest: 3.8.9 Build 15) &nbsp;•&nbsp;
+        <strong>Effective Date:</strong> December 6, 2026 &nbsp;•&nbsp;
+        <strong>Developer:</strong> Nomaan Khan (VirusBoss)
       </p>
-    </header>
-
-    <div class="callout">
-      <p><strong>Core Privacy Guarantee:</strong> Prism AI is an assistive study tool. It takes an on-screen capture <strong>strictly when you tap the floating solve HUD</strong>. It does <strong>not</strong> record your screen in the background, does <strong>not</strong> run persistent surveillance, does <strong>not</strong> log keystrokes or passwords, and <strong>never sells</strong> your personal information.</p>
-    </div>
-
-    <h2>1. Introduction & Developer Information</h2>
-    <p>This Privacy Policy governs the mobile application <strong>Prism AI (Prism OCR Solver)</strong> developed and operated by <strong>Nomaan Khan (Virus Boss)</strong> (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;), hosted at <a href="https://virusboss.in" target="_blank" rel="noopener">virusboss.in</a>. We are dedicated to ensuring full data transparency, user ownership, and compliance with the Google Play Developer Distribution Agreement, GDPR, and CCPA.</p>
-
-    <h2>2. Screen Capture & MediaProjection Policy</h2>
-    <p>Prism AI requires Android's <code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code> permission to provide on-demand study assistance:</p>
-    <ul>
-      <li><strong>User-Initiated On-Demand Operation:</strong> Screen capture is triggered solely when you tap the floating Dynamic Island or Bubble HUD while viewing a study question, practice exam, or PDF notes.</li>
-      <li><strong>Ephemeral Volatile RAM Processing:</strong> The single captured frame resides temporarily in volatile device RAM (never stored to persistent disk) and is scanned by on-device Google ML Kit OCR to extract academic text.</li>
-      <li><strong>Immediate Discard:</strong> The screen image bitmap is destroyed immediately after OCR processing completes. <strong>No screenshots, screen recordings, or video streams are ever stored on disk or transmitted to any server.</strong></li>
-    </ul>
-
-    <h2>3. Permissions &amp; On-Device Architecture</h2>
-    <p>The app requests only minimal permissions required for study functionality and does <strong>not</strong> declare or use <code>BIND_ACCESSIBILITY_SERVICE</code>:</p>
-    <ul>
-      <li><strong>Floating Study Overlay (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Displays a compact, user-controlled floating pill over study PDFs and practice quizzes.</li>
-      <li><strong>Ephemeral Photo &amp; PDF Picker:</strong> User-selected photos or PDFs are processed strictly in memory to solve questions and are never stored on remote servers.</li>
-    </ul>
-
-    <h2>4. Data Collected & How It Is Used</h2>
-    <ul>
-      <li><strong>Extracted Question Text:</strong> The parsed text of the question is transmitted securely over TLS 1.3 to AI reasoning providers (such as Cloudflare Workers AI edge models or Firebase Gemini) to synthesize an accurate solution and explanation. These requests contain academic question text without personal identifiers.</li>
-      <li><strong>Optional Google Sign-In:</strong> If you sign in via Google Credential Manager, we store your email address, display name, and unique Firebase User ID (<code>request.auth.uid</code>) in Cloud Firestore to sync your solved question history and mistake decks across your personal devices.</li>
-      <li><strong>Offline Local Storage:</strong> When offline or signed out, all question history, bookmarks, and physics presets remain stored exclusively on your device's private SQLite / Room database.</li>
-    </ul>
-
-    <h2>5. Third-Party Services &amp; Monetization</h2>
-    <div class="grid-cards">
-      <div class="card">
-        <h3>Google AdMob</h3>
-        <p>Serves non-intrusive banner, app-open, and post-solve interstitial ads inside the main app using Google Play Advertising IDs (<code>AD_ID</code>). Ads never interrupt active solving or floating overlays.</p>
+      <div class="pill-row">
+        <span class="tag">RAM-Only MediaProjection</span>
+        <span class="tag">On-Device Google ML Kit OCR</span>
+        <span class="tag">Google AdMob &amp; Rewarded Ads</span>
+        <span class="tag">Firebase Auth &amp; Firestore</span>
+        <span class="tag">Crashlytics &amp; App Check</span>
       </div>
-      <div class="card">
-        <h3>On-Device OCR &amp; Edge AI</h3>
-        <p>Uses on-device Google ML Kit OCR and encrypted TLS 1.3 inference (Firebase AI Logic / Cloudflare Workers AI). Academic question text is processed without personal identifiers.</p>
+    </section>
+
+    <main class="doc-card">
+      <div class="callout">
+        <strong>Core Privacy Guarantee:</strong> <strong>Solve Anything On Your Screen (Prism AI)</strong> (<code>com.aistudio.ocrmcqsolver.vrsbsx</code>) is an assistive study tool. It captures a single screen frame strictly in volatile RAM via Android MediaProjection <strong>only when you explicitly tap the floating solve HUD</strong>. Screen images are destroyed immediately after on-device Google ML Kit OCR completes. <strong>We never record your screen in the background, never log keystrokes or passwords, and never sell your personal data.</strong>
       </div>
-      <div class="card">
-        <h3>Firebase Auth &amp; Live Class Rooms</h3>
-        <p>Optional Google Sign-In syncs study history and 6-digit Live Class Rooms (rooms automatically expire after 24 hours; local history auto-clears after 7 days).</p>
+
+      <h2>1. Introduction &amp; Developer Information</h2>
+      <p>
+        This Privacy Policy governs the Android mobile application <strong>Solve Anything On Your Screen (Prism AI)</strong> (package <code>com.aistudio.ocrmcqsolver.vrsbsx</code>), developed and operated by <strong>Nomaan Khan (VirusBoss)</strong> ("we", "us", or "our"), hosted at <a href="https://virusboss.in/">virusboss.in</a> and <a href="https://nomaan5541.github.io/prism-privacy-policy/">nomaan5541.github.io/prism-privacy-policy</a>. We are committed to complete data transparency, user control, and strict compliance with the Google Play Developer Program Policies, GDPR, CCPA, and COPPA.
+      </p>
+
+      <h2>2. Screen Capture &amp; Foreground Service MediaProjection Policy</h2>
+      <ul>
+        <li><strong>Strict User-Initiated Trigger:</strong> Screen capture runs exclusively upon your direct physical action — tapping the floating Dynamic Island or Bubble HUD while viewing a study question, practice quiz, or PDF.</li>
+        <li><strong>RAM-Only Ephemeral Processing:</strong> The single captured frame resides temporarily in volatile device RAM, is scanned locally by on-device Google ML Kit OCR to extract academic text, and is immediately recycled and garbage-collected.</li>
+        <li><strong>Zero Persistent Image Storage:</strong> Screenshots, bitmaps, and video streams are NEVER saved to internal storage, external storage, your photo gallery, or uploaded to any remote server.</li>
+      </ul>
+
+      <h2>3. Android Permissions &amp; On-Device Architecture</h2>
+      <p>Prism AI requests only the minimal permissions needed for study assistance and <strong>does not declare or use <code>BIND_ACCESSIBILITY_SERVICE</code></strong>:</p>
+      <ul>
+        <li><strong><code>SYSTEM_ALERT_WINDOW</code> (Display over other apps):</strong> Displays the compact, user-controlled floating Dynamic Island or Bubble HUD over study materials.</li>
+        <li><strong><code>FOREGROUND_SERVICE_MEDIA_PROJECTION</code>:</strong> Enables on-demand, single-frame screen OCR when you tap Solve.</li>
+        <li><strong><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>:</strong> Transmits extracted academic question text to AI engines, syncs optional cloud history, and loads AdMob ads.</li>
+        <li><strong><code>POST_NOTIFICATIONS</code> (Optional, Android 13+):</strong> Displays the active foreground service notification and optional pinned study answer notifications.</li>
+        <li><strong><code>VIBRATE</code> &amp; <code>WAKE_LOCK</code>:</strong> Provides discreet pocket haptic feedback pulses (1–4 buzzes for options A–D) and keeps active solve requests reliable.</li>
+        <li><strong><code>com.google.android.gms.permission.AD_ID</code>:</strong> Allows Google Mobile Ads (AdMob) to access the Android Advertising ID for ad delivery, frequency capping, and fraud prevention.</li>
+      </ul>
+
+      <h2>4. Photo Picker, PDF Answer Keys &amp; Google Forms Helper</h2>
+      <ul>
+        <li><strong>Photo &amp; PDF Answer Keys:</strong> User-selected images (up to 2 MB) or PDFs (up to 3 MB) are processed strictly in memory to extract questions and generate study explanations. Files are never stored permanently on remote servers.</li>
+        <li><strong>Universal Quiz &amp; Google Forms Browser:</strong> When you open a form inside the in-app browser, page text is read only when you trigger a solve. Your Google or school form login cookies remain isolated inside Android's WebView on your device.</li>
+        <li><strong>Shared Form Answer Cache:</strong> When a Google Form link is solved, its hashed link and verified answer text may be cached so classmates opening the same study quiz receive faster responses without duplicate AI calls.</li>
+      </ul>
+
+      <h2>5. AI Reasoning, Edge Inference &amp; Bring Your Own Key (BYOK)</h2>
+      <ul>
+        <li><strong>On-Device Google ML Kit OCR:</strong> Executes 100% locally on your device without uploading raw screen images.</li>
+        <li><strong>Cloudflare Workers AI &amp; Self-Healing Cache:</strong> Extracted academic question text (without personal identifiers) is sent over TLS 1.3 to our edge worker (<code>https://mcq-mate.nomaankhannfs2.workers.dev</code>). Answers may be cached by SHA-256 question hash in Cloudflare KV (<code>ANSWERS_KV</code>) for speed, protected by a 15 req/min per-IP rate guard.</li>
+        <li><strong>Firebase AI Logic (Gemini):</strong> Secure cloud inference via Google Cloud Gemini endpoints protected by Firebase App Check.</li>
+        <li><strong>Personal API Keys (BYOK):</strong> Optional custom keys (NVIDIA NIM, OpenRouter, OpenAI, Google AI Studio) remain stored strictly on your device in private <code>SharedPreferences</code> and are never sent to developer servers.</li>
+      </ul>
+
+      <h2>6. Google AdMob, Rewarded Ads &amp; Bonus Credits System</h2>
+      <p>Prism AI uses <strong>Google Mobile Ads (AdMob)</strong> (<code>play-services-ads</code>, App ID <code>ca-app-pub-3665831670411159~8704985821</code>) inside the main app to keep core study features free:</p>
+      <ul>
+        <li><strong>Ad Formats Used:</strong>
+          <ul>
+            <li><strong>Anchored Adaptive Banners (<code>Prism_Banner</code>):</strong> Shown inline at the bottom of main app screens (never inside the floating solve overlay).</li>
+            <li><strong>App Open Ads (<code>Prism_App_Open</code>):</strong> Shown when returning to the app from the background (with a 120-second cooldown; skipped during onboarding, consent, and active floating overlays).</li>
+            <li><strong>Interstitial Ads (<code>Prism_Interstitial</code>):</strong> Shown non-intrusively after completing a study export (with a 45-second cooldown).</li>
+            <li><strong>Rewarded Video Ads (<code>Prism_Rewarded</code>):</strong> Strictly opt-in; shown <strong>only</strong> when you tap <strong>Watch Ad</strong> in the Rewards &amp; Daily Credits card.</li>
+          </ul>
+        </li>
+        <li><strong>Bonus Credits Rewards System:</strong> Completing a Rewarded Video Ad unlocks 1 daily bonus pack (+5 Cloud Solves, +3 Quick Follow-Ups, +2 Photo Keys, +1 PDF Key, and +2 Google Forms), capped at 5 reward claims per UTC day. Rewards are granted only after AdMob SDK verification of ad completion.</li>
+        <li><strong>Data Collected by AdMob &amp; Impression-Level Ad Revenue:</strong> Google AdMob may collect your Google Advertising ID (<code>AD_ID</code> / AAID), coarse IP-based location, device/app diagnostics, and ad interaction events for ad delivery, frequency capping, fraud prevention, and impression-level ad revenue reporting via Google Analytics / Firebase.</li>
+        <li><strong>Opt-Out / Reset:</strong> You can reset or delete your Advertising ID anytime in Android: <strong>Settings → Google → Ads → Delete / Reset Advertising ID</strong>.</li>
+      </ul>
+
+      <h2>7. Authentication, Cloud Sync, Daily Quotas &amp; Anti-Abuse Guard</h2>
+      <ul>
+        <li><strong>Optional Google Sign-In:</strong> Powered by Jetpack Credential Manager &amp; Firebase Authentication. When you sign in, we store your Firebase User ID (<code>uid</code>), email address, and display name in Cloud Firestore to sync your solved history, mistake decks, and daily quota/reward counters (<code>rewardClaimsToday</code>).</li>
+        <li><strong>Daily Quotas &amp; Device Abuse Guard:</strong> To protect shared cloud AI budgets and prevent quota or reward farming across multiple accounts on the same phone, we compute a one-way hashed device identifier (<code>DeviceAbuseGuard</code>) synced with Firestore (<code>/deviceGuards/{deviceHash}</code>).</li>
+        <li><strong>Live Class Rooms:</strong> 6-digit QR sync rooms allow up to 40 participants to share study answers. Rooms automatically expire after 24 hours, and local device history auto-clears after 7 days.</li>
+      </ul>
+
+      <h2>8. Firebase Analytics, App Check &amp; Crashlytics</h2>
+      <ul>
+        <li><strong>Google Analytics for Firebase:</strong> Linked with AdMob to measure app engagement, feature usage, and impression-level ad revenue.</li>
+        <li><strong>Firebase App Check:</strong> Verifies app and device authenticity to block automated abuse.</li>
+        <li><strong>Firebase Crashlytics:</strong> Collects anonymized crash stack traces and device state metadata to diagnose and fix stability issues.</li>
+      </ul>
+
+      <h2>9. Security &amp; Data Retention</h2>
+      <ul>
+        <li>All network traffic is encrypted in transit using <strong>TLS 1.3 / HTTPS</strong> (cleartext traffic is disabled).</li>
+        <li>Sensitive local tokens are protected via hardware-backed Android Keystore, and Firestore enforces strict per-user ownership rules.</li>
+        <li>Offline history, bookmarks, and presets remain stored locally in your device's private Room/SQLite database and auto-clear after 7 days.</li>
+      </ul>
+
+      <h2>10. Your Rights, Data Control &amp; Account Deletion (GDPR / CCPA)</h2>
+      <p>You have complete control over your personal data:</p>
+      <ul>
+        <li><strong>In-App Account &amp; Cloud Deletion:</strong> Delete your account and all associated cloud records anytime at <strong>Settings → Account → Delete Account &amp; Cloud Data</strong>.</li>
+        <li><strong>Local Storage Wipe:</strong> Clear local history at <strong>Settings → History → Clear All</strong> or via Android <strong>Settings → Apps → Prism AI → Clear Storage</strong>.</li>
+        <li><strong>Public Web Deletion Portal &amp; Email Requests:</strong> Visit our <a href="https://nomaan5541.github.io/prism-privacy-policy/delete-account/">Account &amp; Data Deletion Page</a> or email <a href="mailto:nomaankhangta@gmail.com">nomaankhangta@gmail.com</a> / <a href="mailto:nomaankhannfs2@gmail.com">nomaankhannfs2@gmail.com</a> with your Google account email, and all cloud records will be permanently purged within 48 hours.</li>
+      </ul>
+
+      <h2>11. Children's Privacy (COPPA)</h2>
+      <p>
+        Prism AI is intended for students and learners aged <strong>13 and older</strong> (Target age groups: 13–17 and 18+). We do not knowingly collect personal data from children under 13. If you believe a child under 13 has provided personal information, contact us immediately for prompt removal.
+      </p>
+
+      <h2>12. Contact Information</h2>
+      <ul>
+        <li><strong>Developer:</strong> Nomaan Khan (VirusBoss)</li>
+        <li><strong>Website:</strong> <a href="https://virusboss.in/">https://virusboss.in</a></li>
+        <li><strong>Primary Contact:</strong> <a href="mailto:nomaankhangta@gmail.com">nomaankhangta@gmail.com</a></li>
+        <li><strong>Support Email:</strong> <a href="mailto:nomaankhannfs2@gmail.com">nomaankhannfs2@gmail.com</a></li>
+      </ul>
+
+      <div class="footer">
+        <span>© 2026 VirusBoss (Nomaan Khan). All rights reserved.</span>
+        <span>
+          <a href="https://virusboss.in/">Home</a> •
+          <a href="https://nomaan5541.github.io/prism-privacy-policy/delete-account/">Delete Account</a> •
+          <a href="https://github.com/nomaan5541" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </span>
       </div>
-      <div class="card">
-        <h3>Firebase App Check &amp; Crashlytics</h3>
-        <p>App Check verifies device legitimacy against abuse, and Crashlytics captures anonymized crash logs to maintain stability.</p>
-      </div>
-    </div>
-
-    <h2>6. User Rights, Data Control & Account Deletion</h2>
-    <p>You have full autonomy over your data:</p>
-    <ul>
-      <li><strong>In-App Deletion:</strong> Instantly wipe your cloud data or delete your account at <em>Settings &gt; Account &gt; Delete Account &amp; Data</em>.</li>
-      <li><strong>Local Data Wipe:</strong> Clear all local history at <em>Settings &gt; History &gt; Clear All</em> or Android <em>Settings &gt; Apps &gt; Prism &gt; Clear Storage</em>.</li>
-      <li><strong>Email Deletion Request:</strong> Send a deletion request to <a href="mailto:nomaankhangta@gmail.com">nomaankhangta@gmail.com</a>, and all associated cloud records will be permanently purged within 48 hours.</li>
-    </ul>
-
-    <h2>7. Children's Privacy (COPPA)</h2>
-    <p>Prism AI is designed for students and learners aged 13 and older (Target age groups: 13-17 and 18+). We do not knowingly collect personal data from children under 13. If you believe a child has provided us with personal data, please contact us immediately to remove it.</p>
-
-    <h2>8. Security Protections</h2>
-    <p>All data in transit is protected using TLS 1.3 encryption. Local sensitive tokens are secured using the hardware-backed Android Keystore, and Firestore cloud databases enforce strict per-user ownership rules.</p>
-
-    <h2>9. Contact Information</h2>
-    <div class="contact-box">
-      <p><strong>Developer:</strong> Nomaan Khan (Virus Boss)</p>
-      <p><strong>Website:</strong> <a href="https://virusboss.in" target="_blank" rel="noopener">https://virusboss.in</a></p>
-      <p><strong>Primary Contact:</strong> <a href="mailto:nomaankhangta@gmail.com">nomaankhangta@gmail.com</a></p>
-      <p><strong>Support Email:</strong> <a href="mailto:nomaankhannfs2@gmail.com">nomaankhannfs2@gmail.com</a></p>
-    </div>
-
-    <footer>
-      <p>&copy; 2026 Virus Boss (Nomaan Khan). All rights reserved.</p>
-      <p style="margin-top: 6px;"><a href="https://virusboss.in">Home</a> &bull; <a href="https://virusboss.in/privacy-policy">Privacy Policy</a> &bull; <a href="https://github.com/nomaan5541">GitHub</a></p>
-    </footer>
+    </main>
   </div>
 </body>
 </html>
